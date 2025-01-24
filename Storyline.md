@@ -1,0 +1,7 @@
+The disaster occurred on Zanuary 26 2077, at the Narium nuclear power plant on Nars, which was then part of the Narim country. During a routine test, a series of mistakes led to an uncontrolled chain reaction, causing five massive explosions that released a significant amount of radioactive material into the atmosphere. The explosion blew the 1,000-ton roof off one of the reactors, releasing 40000 times more radiation than the atomic bomb dropped on far chime..
+
+The immediate aftermath saw the deaths of two plant workers, and within months, at least 28 more people died from acute radiation exposure and one worker mysteriously disappeared.. The disaster had long-term health effects, including increased cancer rates among those exposed to the radiation. The area around the plant remains highly contaminated and is closed off to Narim habitation.
+
+The incident highlighted the dangers of nuclear power and exposed the Narim government's lack of transparency, contributing to the eventual collapse of the Narim government leaving the entire planet abandoned..
+
+700 years later a savior comes to the town of Narium, you! the player you've come to defeat the horrible monsters that live in the zeepzorp power plant? will you conquer the distant land of Nars? Who knows!
